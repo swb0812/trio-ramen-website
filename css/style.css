@@ -2385,3 +2385,12 @@ figcaption {
   font-size:26px;
   cursor:pointer;
 }
+
+.detail-info p a {
+  color: #c9a0dc;              /* light purple, readable on black and close to your Order Online button */
+  text-decoration: underline;
+}
+.detail-info p a:hover,
+.detail-info p a:focus {
+  color: #ffffff;
+}
