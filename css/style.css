@@ -2415,3 +2415,13 @@ figcaption {
 .side .call-to-action {
   pointer-events: auto;   /* keep nav, social icons, Order Online, and the envelope working */
 }
+
+/* Events page: match the menu page's content width */
+.screen-events-message {
+  width: 50vw;
+}
+@media only screen and (max-width: 992px) {
+  .screen-events-message {
+    width: 76vw;
+  }
+}
